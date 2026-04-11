@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Professional Nursing Mastery: 100 Unique Items</title>
+    <title>Professional Nursing Mastery: 50 Unique Items</title>
     <style>
         :root {
             --primary: #1e293b; --accent: #2563eb; --success: #16a34a;
@@ -40,7 +40,7 @@
             <label><strong>Clinician Name:</strong></label>
             <input type="text" id="nurseName" placeholder="Enter Full Name for Validation...">
         </div>
-        <button class="btn" onclick="buildExam()">Generate Unique 100-Item Form</button>
+        <button class="btn" onclick="buildExam()">Generate Unique 50-Item Form</button>
     </div>
 
     <form id="exam-form" style="display:none;"></form>
@@ -161,7 +161,7 @@ function gradeExam() {
     document.getElementById('exam-form').style.display = 'none';
     document.getElementById('results-area').style.display = 'block';
     document.getElementById('finalName').innerText = `Report for: ${document.getElementById('nurseName').value}`;
-    document.getElementById('scoreDisplay').innerText = `${score}/100`;
+    document.getElementById('scoreDisplay').innerText = `${score}/50`;
     window.scrollTo(0,0);
 }
 </script>
